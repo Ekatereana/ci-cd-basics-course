@@ -1,0 +1,5 @@
+# Everything private lives in internal/ and never reaches GitHub.
+# Put any new private note, reuse map, cost sheet, or reference asset in internal/.
+/internal/
+
+.DS_Store
